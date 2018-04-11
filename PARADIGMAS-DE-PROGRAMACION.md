@@ -31,12 +31,7 @@ Propiedad por la que es posible construir clases a partit de clases ya existente
 
 Algunos ejemplos de LOO son: Smaltalk, C++, Java.
 
-
-
-
-
-
-
+***
 
 **Bibliografia:**
 
