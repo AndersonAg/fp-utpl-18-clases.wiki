@@ -1,4 +1,9 @@
-            ![](https://github.com/AndersonAg/fp-utpl-18-clases/blob/master/Screenshot_1.png)
+![](https://github.com/AndersonAg/fp-utpl-18-clases/blob/master/Screenshot_1.png)
+
+## Universidad Técnica Particular De Loja
+### FUNDAMENTOS DE PROGRAMACION
+### Alumno: Anderson Aguirre
+
 Un paradigma de  programación es una colección de patrones conceptuales que moldean la forma de razonar sobre problemas, de formular soluciones y de estructurar programas.
 Los paradigmas de programación son: 
 ### Programación imperativa
@@ -31,6 +36,11 @@ Entidad de una determinada clase con un determinado estado (valores del conjunto
 Propiedad por la que es posible construir clases a partit de clases ya existentes.
 
 Algunos ejemplos de LOO son: Smaltalk, C++, Java.
+
+
+
+
+
 
 ***
 
