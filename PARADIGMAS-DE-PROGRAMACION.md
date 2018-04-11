@@ -22,10 +22,14 @@ Ejemplo de lenguaje: Prolog.
 
 ### Programación orientada a objetos (POO):
 El paradigma orientado a objetos se refiere a un estilo de programación. un lenguaje de programación orientado a objetos puede ser tanto imperativo como funcional o lógico. Lo que caracteriza un LOO es la forma de manejar la informacion que esta basada en tres conceptos:
-Clase:
+### Clase:
 Tipo de dato con unas determinadas propiedades y una determinada funcionalidad.
-Objeto: Entidad de una determinada clase con un determinado estado (valores del conjunto de sus propiedades) capaz de interactuar con otros objetos.
+### Objeto: 
+Entidad de una determinada clase con un determinado estado (valores del conjunto de sus propiedades) capaz de interactuar con otros objetos.
+### Herencia: 
+Propiedad por la que es posible construir clases a partit de clases ya existentes.
 
+Algunos ejemplos de LOO son: Smaltalk, C++, Java.
 
 
 
