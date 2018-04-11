@@ -33,3 +33,10 @@ Algunos ejemplos de LOO son: Smaltalk, C++, Java.
 
 
 
+Bibliografia:
+-http://www.monografias.com/trabajos107/paradigmas-programacion/paradigmas-programacion.shtml
+-https://s3.amazonaws.com/academia.edu.documents/38609102/introduccion_a_la_programacion_teoria_y_practica.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1523467620&Signature=uKnKiZhofTkOVSgV6oLZXJMQPr4%3D&response-content-disposition=inline%3B%20filename%3DIntroduccion_a_la_Programacion._Teoria_y.pdf
+-http://cienciaeducacion502.blogspot.com/2013/12/paradigmas-de-programacion.html
+
+
+
