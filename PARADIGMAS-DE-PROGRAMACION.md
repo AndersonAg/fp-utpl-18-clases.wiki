@@ -16,15 +16,15 @@ Es un paradigma en el que todas las sentencias son funciones en el sentido matem
 Un programa es una función que se define por composición de funciones mas simples.
 un ejemplo de lenguaje que utiliza este paradigma es LISP.
 
-##Programación Lógica:
+### Programación Lógica:
 En este paradigma un programa consiste en declarar una serie de hechos (elementos conocidos, relación de objetos concretos) y reglas (relación general entre objetos que cumplen unas propiedades) y luego preguntar por un resultado.
 Ejemplo de lenguaje: Prolog.
 
-##Programación orientada a objetos (POO):
+### Programación orientada a objetos (POO):
 El paradigma orientado a objetos se refiere a un estilo de programación. un lenguaje de programación orientado a objetos puede ser tanto imperativo como funcional o lógico. Lo que caracteriza un LOO es la forma de manejar la informacion que esta basada en tres conceptos:
-###Clase:
+Clase:
 Tipo de dato con unas determinadas propiedades y una determinada funcionalidad.
-###
+Objeto: Entidad de una determinada clase con un determinado estado (valores del conjunto de sus propiedades) capaz de interactuar con otros objetos.
 
 
 
