@@ -1,3 +1,4 @@
+![](https://github.com/AndersonAg/fp-utpl-18-clases/blob/master/Screenshot_1.png)
 Un paradigma de  programación es una colección de patrones conceptuales que moldean la forma de razonar sobre problemas, de formular soluciones y de estructurar programas.
 Los paradigmas de programación son: 
 ### Programación imperativa
